@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7fc" />
+    <meta name="description" content="원하는 AI 모델로 PDF를 번역하고 원문과 나란히 읽으세요." />
+    <title>Folio · PDF 번역 작업실</title>
+    <script type="module" crossorigin src="./assets/index-Cu1mryQP.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Batg-jhh.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
