@@ -1,0 +1,39 @@
+{
+  "format": "folio-experiment",
+  "version": 1,
+  "title": "이탈리아어 VEP 교재 3페이지 용어집 전략 비교",
+  "input": {
+    "start": 1,
+    "end": 3,
+    "source": "it",
+    "target": "ko",
+    "style": "study",
+    "ocrMode": "always",
+    "ocrCode": "ita",
+    "layout": true,
+    "termMode": "english",
+    "termDomain": "치과보철학"
+  },
+  "candidates": [
+    {
+      "id": "no-glossary",
+      "label": "용어집 끔",
+      "body": { "provider": "openai", "model": "gpt-6-luna" },
+      "glossary": { "mode": "off" }
+    },
+    {
+      "id": "page-glossary",
+      "label": "페이지별 추출",
+      "body": { "provider": "openai", "model": "gpt-6-luna" },
+      "glossary": { "mode": "page", "model": { "provider": "openai", "model": "gpt-6.2-sol" } }
+    },
+    {
+      "id": "adaptive-glossary",
+      "label": "초기 묶음 + 필요한 문장만 교정",
+      "body": { "provider": "openai", "model": "gpt-6-luna" },
+      "glossary": { "mode": "adaptive", "model": { "provider": "openai", "model": "gpt-6.2-sol" } },
+      "repair": true
+    }
+  ],
+  "judge": { "provider": "openai", "model": "gpt-6.2-sol" }
+}
